@@ -131,3 +131,16 @@ YouTubeDownloader/
 ## License
 
 MIT License
+
+
+---
+
+## ☕ Support This Project
+
+If you find this project useful, you can support my work by sending a **BEP-20 (BNB Smart Chain)** donation to:
+
+**BEP-20 Address:** `0xcf61aab37753ddc4651d275a737d023fbfdc9dda`
+
+![Donate QR](donate.png)
+
+Thanks for your support! ❤️
